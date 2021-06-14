@@ -1,1 +1,2 @@
 I use the [Circuit Simulator](http://www.falstad.com/circuit/circuitjs.html) to design a simple computer. I avoid Google and Wikipedia as much as possible and see where my own thoughts lead me.
+Code is mostly text to be used with pre-mentioned Circuit Simulator.
